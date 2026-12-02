@@ -1,0 +1,21 @@
+{
+  "name": "vinexa-health-app",
+  "private": true,
+  "version": "0.1.0",
+  "description": "VINEXA Health ATM — kiosk-friendly healthcare welcome and checkup application",
+  "workspaces": [
+    "frontend",
+    "backend"
+  ],
+  "scripts": {
+    "dev": "npm run dev --workspace frontend",
+    "dev:frontend": "npm run dev --workspace frontend",
+    "dev:backend": "npm run dev --workspace backend",
+    "build": "npm run build --workspace frontend",
+    "lint": "npm run lint --workspace frontend",
+    "start:backend": "npm run start --workspace backend"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

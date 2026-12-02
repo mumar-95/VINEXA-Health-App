@@ -1,0 +1,28 @@
+.page {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background:
+    radial-gradient(circle at top right, rgba(34, 178, 196, 0.12), transparent 36%),
+    radial-gradient(circle at bottom left, rgba(30, 120, 208, 0.1), transparent 40%),
+    linear-gradient(180deg, #eef5f9 0%, #f7fafc 48%, #eef3f7 100%);
+}
+
+.main {
+  flex: 1;
+  display: grid;
+  grid-template-columns: minmax(240px, 1fr) minmax(320px, 460px);
+  gap: clamp(1.25rem, 3vw, 2.5rem);
+  align-items: center;
+  width: min(1120px, 100%);
+  margin: 0 auto;
+  padding: clamp(1.25rem, 3vw, 2.5rem) clamp(1rem, 3vw, 1.75rem)
+    clamp(1.5rem, 3vw, 2.75rem);
+}
+
+@media (max-width: 900px) {
+  .main {
+    grid-template-columns: 1fr;
+    align-items: stretch;
+  }
+}

@@ -1,0 +1,23 @@
+[theme]
+base = "light"
+primaryColor = "#00B5D8"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#FFFFFF"
+textColor = "#0F2B4C"
+linkColor = "#1E78D0"
+borderColor = "#E2E8F0"
+baseRadius = "1rem"
+buttonRadius = "999px"
+showWidgetBorder = true
+font = "Inter:https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+headingFont = "Inter:https://fonts.googleapis.com/css2?family=Inter:wght@600;700&display=swap"
+baseFontSize = 16
+headingFontWeights = [700, 700, 700, 600, 600, 600]
+paddingTop = "0.75rem"
+paddingBottom = "1.5rem"
+
+[client]
+showSidebarNavigation = false
+
+[server]
+headless = true

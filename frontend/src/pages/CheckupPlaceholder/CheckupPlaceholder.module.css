@@ -1,0 +1,71 @@
+.page {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background:
+    radial-gradient(circle at top right, rgba(34, 178, 196, 0.12), transparent 36%),
+    linear-gradient(180deg, #eef5f9 0%, #f7fafc 100%);
+}
+
+.main {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem 1.25rem;
+}
+
+.panel {
+  width: min(520px, 100%);
+  background: #ffffff;
+  border-radius: 20px;
+  border: 1px solid rgba(15, 40, 70, 0.06);
+  box-shadow: 0 18px 40px rgba(15, 40, 70, 0.08);
+  padding: 2rem 1.5rem;
+  text-align: center;
+}
+
+.title {
+  margin: 0 0 0.75rem;
+  font-family: var(--font-display);
+  font-size: 1.6rem;
+  color: var(--color-navy);
+}
+
+.message {
+  margin: 0 0 0.75rem;
+  color: var(--color-text);
+  line-height: 1.5;
+}
+
+.language {
+  margin: 0 0 1.5rem;
+  color: var(--color-text-muted);
+  font-size: 0.95rem;
+}
+
+.back {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 48px;
+  min-width: 140px;
+  padding: 0.7rem 1.2rem;
+  border: 1.5px solid var(--color-cyan);
+  border-radius: 12px;
+  background: #eefafc;
+  color: var(--color-navy);
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.back:hover {
+  background: #e2f6f9;
+}
+
+.back:focus-visible {
+  outline: 3px solid rgba(34, 178, 196, 0.45);
+  outline-offset: 2px;
+}
